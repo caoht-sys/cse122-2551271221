@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 15px;
+  display: flex;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  font-family: "Times New Roman", Times, serif;
+  color: #222;
+}
+
+.bai-viet {
+  width: 820px;
+  max-width: 100%;
+  margin: auto;
+  padding: 28px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 18px 45px rgba(3, 38, 60, 0.45);
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 29px;
+  line-height: 1.25;
+  text-align: center;
+  color: #0b3d5c;
+}
+
+.sapo {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: #0b3d5c;
+  color: #ffffff;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.anh {
+  float: right;
+  width: 266px;
+  height: 174px;
+  margin: 0 0 10px 10px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.than-bai {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.than-bai:last-child {
+  margin-bottom: 0;
+}
+
+.than-bai::first-letter {
+  float: left;
+  padding: 0.1rem 0.4rem 0 0;
+  color: #0b3d5c;
+  font-size: 6rem;
+  font-weight: bold;
+  line-height: 0.85;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 12px;
+  }
+
+  .bai-viet {
+    padding: 20px;
+  }
+
+  .than-bai {
+    text-align: left;
+  }
+}
+
+@media (max-width: 420px) {
+  .anh {
+    width: 45%;
+    height: auto;
+  }
+}
