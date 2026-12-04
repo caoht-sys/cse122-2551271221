@@ -1,0 +1,156 @@
+/* ===== Trang biểu mẫu liên hệ khách hàng ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  display: grid;
+  place-items: center;
+  background: #f1f5f9;
+  color: #1f2937;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Khung thẻ form */
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 38px rgba(15, 23, 42, 0.13);
+}
+
+/* Đầu thẻ form */
+.the-form header {
+  padding: 20px 26px;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.the-form header h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.the-form header p {
+  margin: 1px 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Thân form */
+.the-form form {
+  padding: 24px 26px 26px;
+}
+
+/* Hàng 2 cột ngang nhau */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Một trường nhập */
+.truong {
+  margin-bottom: 16px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #334155;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #000000;
+}
+
+.truong textarea {
+  display: block;
+  line-height: 1.2;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+/* Hàng hộp kiểm đồng ý */
+.hang-dong-y {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 16px;
+}
+
+.hang-dong-y input[type="checkbox"] {
+  grid-column: 2;
+  justify-self: center;
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.hang-dong-y label {
+  grid-column: 4;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #1f2937;
+  cursor: pointer;
+}
+
+/* Hàng nút bấm */
+.hang-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.hang-nut button {
+  padding: 11px 23px;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.nut-gui:hover {
+  background: #0d625b;
+}
+
+.nut-nhap-lai {
+  background: #e2e8f0;
+  color: #1f2937;
+}
+
+.nut-nhap-lai:hover {
+  background: #d6dee8;
+}
