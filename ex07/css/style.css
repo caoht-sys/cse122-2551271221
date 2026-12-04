@@ -1,0 +1,118 @@
+/* ===== Trang chương trình khuyến mãi dầu gội Double Rich ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 44px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f1f1f1;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f1f1f;
+}
+
+/* Khung khuyến mãi */
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+.khung-km header {
+  padding: 14px;
+  background: #c8102e;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+  padding: 7px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+/* Thân: 2 cột, vạch kẻ dọc ở giữa */
+.than {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 24px;
+  padding: 28px 24px 44px;
+}
+
+.cot {
+  min-width: 0;
+}
+
+.vach {
+  background: #d7d7d7;
+}
+
+/* Tiêu đề mục */
+.cot h2 {
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c8102e;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.o-vuong {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #c8102e;
+  margin-top: 1px;
+}
+
+/* Danh sách gạch đầu dòng */
+.cot ul {
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.cot li {
+  position: relative;
+  margin-bottom: 6px;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cot li::before {
+  content: "\2022";
+  position: absolute;
+  left: 2px;
+  top: -1px;
+  font-size: 14px;
+}
+
+/* Ảnh sản phẩm nổi góc phải cột */
+.anh-sp {
+  float: right;
+  width: 176px;
+  height: auto;
+  margin: 2px 0 12px 18px;
+}
