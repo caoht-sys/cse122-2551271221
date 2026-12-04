@@ -1,0 +1,52 @@
+/* Bài 11: Thư viện ảnh danh thắng Việt Nam (figure / figcaption) */
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.thu-vien {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 32px 0 32px;
+}
+
+.thu-vien h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+  text-align: center;
+}
+
+.mo-ta {
+  margin: 0 0 25px;
+  font-size: 14px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.luoi-anh figure {
+  margin: 0;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.luoi-anh figure img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.luoi-anh figcaption {
+  padding: 10px 14px;
+  font-size: 13px;
+}
