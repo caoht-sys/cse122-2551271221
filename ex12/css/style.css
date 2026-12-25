@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f2f5;
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  padding: 20px;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  padding: 24px;
+  text-align: center;
+}
+
+.to-lich {
+  border: 1px solid #ccc;
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  padding: 18px 16px;
+}
+
+.nam {
+  color: #C62828;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.thang {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.thu {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.chao {
+  color: #C62828;
+  font-size: 17px;
+  font-style: italic;
+  margin: 16px 0;
+}
+
+#form-lich {
+  border: 2px solid #1565C0;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+}
+
+.nhom-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nhom-nhap label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nhom-nhap input {
+  width: 66px;
+  padding: 6px;
+  text-align: center;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#nam {
+  width: 78px;
+}
+
+.nut-in {
+  padding: 8px 14px;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.nut-in:hover {
+  background-color: #0d47a1;
+}
