@@ -1,0 +1,17 @@
+{
+  "name": "cse122-exercises-12-to-17",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành lập trình web CSE122 (ex12 - ex17)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server ."
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "cse122"
+  ],
+  "license": "MIT"
+}
