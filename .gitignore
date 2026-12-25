@@ -1,0 +1,18 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Node.js / Dependencies
+node_modules/
+
+# Build / Distribution
+dist/
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
